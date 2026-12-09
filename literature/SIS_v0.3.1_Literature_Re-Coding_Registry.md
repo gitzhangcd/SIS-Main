@@ -3621,3 +3621,61 @@ P0 065/071/080: [audit](evidence-map/audits/SIS_P0_Reaudit_2026-12-07.md). No fi
 5. Distinguish repeated training and amortized procedural reuse from independently improved optimizer capability. Common-target swaps with stateful frozen baselines and fixed asset transport.
 Impact: MEASUREMENT_IDENTIFICATION_DELTA; secondary BENCHMARK_DELTA; CorePressure WATCH; ScientificCoreDelta 0. §§36–38,54,56,66–69,82,91–94,165,170,FR5 checked. No uncovered canonical estimand or nonreplaceable capability established; no normative changes.
 P0 030/092/116: [audit](../evidence-map/audits/SIS_P0_Reaudit_2026-12-08.md). No final promotion.
+
+---
+
+## Daily literature intelligence｜2026-12-09
+
+### SIS-CAND-20261209-01｜How can we assess human-agent interactions? Case studies in software agent design
+- **StudyVersionRecord:** Chen et al.; ICML 2026, PMLR 306:16105–16124, July 6–11; delayed discovery; https://proceedings.mlr.press/v306/chen26da.html ; same study arXiv:2510.09801 (2025-10-10 per original record), https://arxiv.org/abs/2510.09801 ; abstract-level; author code https://github.com/valeriechen/PULSE.
+- **SIS:** DESCRIPTIVE_ONLY measurement; SCF ORGANIZATION_EFFECT candidate for design-specific contrasts; BGT; MEAS/EG/ID/BT; HUMAN_SATISFACTION_PREDICTION_POWERED_EFFECT_INTERVAL; CL1/I1/T1. First coder provisional; no adjudicated promotion.
+- **Evidence / boundary / kill test:** INSTRUMENT/LIMIT: PULSE combines sparse human ratings and model predictions with prediction-powered inference; >15k users, reported 40% interval reduction vs conventional A/B, benchmark and in-use rankings disagree. Rating availability, predictive calibration, repeated users, assignment and missing-not-at-random feedback remain to audit. Satisfaction is not objective correctness; compare randomized variants, independent functionality gold, cluster-aware intervals. SHARPENS; Must Read.
+
+### SIS-CAND-20261209-02｜Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries
+- **StudyVersionRecord:** Xu; https://arxiv.org/html/2612.11599v1 ; Dec 7 submission, Dec 8 listing; §§Method, Analysis, Tables 2–3; author states AAAI 2027 accepted, archive not verified.
+- **SIS:** ASR ACTION_SELECTION_EFFECT / REGULATION_NET_VALUE candidates; separate SDR RECOVERY_EFFECT candidate; BGT; DR/TD/MEAS/ID/BT; REPAIR_MINUS_DAMAGE_BY_BOUNDARY_SIGNAL; CL1/I2-local candidate/T1. First coder provisional; no adjudicated promotion.
+- **Evidence / boundary / kill test:** SUPPORT/LIMIT: three base and two replacement models, three sources; distinguishes base errors repaired from base-correct actions damaged. Table 3 base 69.70%, fixed LoTISGate 78.08%, learned 78.17%, random 73.22%, always 81.18%; gate uses 30.81% of always-escalate strong-token budget, ten split means, not independent replications. Candidate set, logit access, calibration and replacement quality, single-step not downstream outcomes. Test repeated rollouts, full cost and repair/damage under shift. SHARPENS; Must Read.
+
+### SIS-CAND-20261209-03｜The Trace of a Lucky Answer: Measuring Confidence on Chain-Following Tasks
+- **StudyVersionRecord:** Hu and Tang; https://arxiv.org/abs/2612.11641 ; Dec 7, Dec 8 discovery; abstract and HTML section outline.
+- **SIS:** DESCRIPTIVE_ONLY measurement; ASR SELECTIVE_ACTION_UTILITY candidate; BGT; MEAS/ID/DR/BT; DECISIVE_FACT_EDIT_INVARIANCE_AND_ESCALATION_VALUE; CL1/I1/T1. First coder provisional; no adjudicated promotion.
+- **Evidence / boundary / kill test:** LIMIT/NULL: paired edits reverse correct binary answer, invariant output is correct on one member by chance; beyond one hop most correct answers invariant in 11/12 models; confidence AUROC .59–.72 even on such pairs; median 3% (max 23%) oracle routing gain recovered by confidence gate under stated costs. Decoy edits suggest pooled signal, not identified internal pathway. Synthetic chain structure, edit validity, cost and reference oracle limit scope. Crossed decisive/decoy edits, independent decision-specific intervention benefit. SHARPENS; Must Read.
+
+### SIS-CAND-20261209-04｜When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift
+- **StudyVersionRecord:** An, Im, Hwang; https://arxiv.org/html/2612.11614v1 ; Dec 7, Dec 8 listing; §§5.2–5.3 Tables 3–4.
+- **SIS:** SDR RECONFIGURATION_TRAJECTORY_EFFECT / RECOVERY_EFFECT candidates; separate ASR POLICY_VALUE candidate; BGT; TD/MI/DR/EG/MEAS/ID/BT; DRIFT_BY_FROZEN_MEMORY_UTILITY_AND_REPAIR; CL1/I2-local candidate/T1. First coder provisional; no adjudicated promotion.
+- **Evidence / boundary / kill test:** SUPPORT/LIMIT/negative boundary: 80 drift rules across four sites, 129 test episodes. Memory utility vs no-memory Flash +6.2pp pre / +3.1 post / +10.1 repair; Pro +5.4 / −3.9 / 0.0. Judged stale entries Flash 25.9→20.5%, Pro 23.1→20.3%. Repair applied sequentially, final staleness vs online utility different windows, judge labels and extra re-exploration cost. Randomize true/sham repair, freeze sequence, measure time to loss/recovery and compare fresh/no-memory. SHARPENS; Must Read.
+
+### SIS-CAND-20261209-05｜How to Train Your Swarm: Counterfactual Credit for Scalable Communication
+- **StudyVersionRecord:** Wang and Yue; https://arxiv.org/html/2612.10834v1 ; Dec 7, Dec 8 discovery; §§4.3–4.4 Table 2, abstract.
+- **SIS:** SCF CAUSAL_MECHANISM_EFFECT candidate; BGT; CSCI hypothesis only; MI/IA/MEAS/ID/BT; MESSAGE_CREDIT_BY_RECEIVER_TASK_REWARD; CL1/I2-local candidate/T2 performance-only. First coder provisional; no adjudicated promotion.
+- **Evidence / boundary / kill test:** SUPPORT/LIMIT: CoMO estimates counterfactual message rewards via sibling rollouts under within-round conditional independence. 27B trained with four workers, zero-shot up to 512 and 4M context; unseen 4M task +13 points vs strongest baseline. Table 2 three-seed mean word counting .806 full/.743 zero-decode/.514 vanilla/.671 shared reward; unseen BABILong 512k .787/.760/.691/.746. Frozen worker transfer to orchestrator is performance evidence; no independent capability construct or invariant mechanism. Reward standardization and extra decoding differ. Match lifetime cost, manipulate message content, test receiver reliance and common-task ability. SHARPENS; Must Read.
+
+### SIS-CAND-20261209-06｜A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization
+- **StudyVersionRecord:** Sun et al.; NOVA; https://arxiv.org/html/2612.08441v1 ; Dec 5, Dec 8 discovery; §6 Tables 7–8 and abstract.
+- **SIS:** ASR POLICY_VALUE candidate; SDR LONG_HORIZON_EFFECT hypothesis; BGT; DR/TD/MI/IA/EG/MEAS/ID/BT; BUDGET_MEDIATED_RESEARCH_POLICY_AND_DEPLOYMENT_VALUE; CL1/I1/T1. First coder provisional; no adjudicated promotion.
+- **Evidence / boundary / kill test:** SUPPORT/implementation/LIMIT: shared experimental state, budget-mediated selection and role-policy evolution. Competition 1/630 preliminary, 4/20 final; production 75 pCVR ideas→50 small→8 full→2 human-approved A/B tests with GMV +2.2%/+1.3%. Selected candidates, no random assignment of research architecture established, two tests not all candidates, no common-target meta-improvement. Compare fixed stateful optimizer, equal resource and blinded held-out task family; track failure/selection denominator. SHARPENS; Must Read.
+
+### SIS-CAND-20261209-07｜The Evolution of the Artificial Pin Factory: Selection Spreads a Division of Labor Among Large Language-Model Agents Where It Pays
+- **StudyVersionRecord:** Vallier et al.; https://arxiv.org/abs/2612.11587 ; Dec 7, Dec 8 discovery; abstract only.
+- **SIS:** SCF ORGANIZATION_EFFECT candidate; SDR TRAJECTORY_EFFECT hypothesis for selection dynamics; BGT; CSCI hypothesis only; MI/IA/TD/MEAS/ID/BT; SELECTION_BY_TASK_DIFFICULTY_ROLE_STRUCTURE; CL1/I1/T1. First coder provisional; no adjudicated promotion.
+- **Evidence / boundary / kill test:** SUPPORT/LIMIT/negative boundary: fixed identical model copies, predefined roles varied by evolutionary selection vs random copying. Voting persists on easy puzzles; division of labor spreads on intermediate tasks, dissent roles on traps; gains not across all models. Restricted search grammar, chiefly one model, budget matching and repeat counts not audited. Randomize role rules × independently measured component skill × difficulty with equal compute. SHARPENS; Must Read.
+
+### SIS-CAND-20261209-08｜When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems
+- **StudyVersionRecord:** Nath et al.; https://arxiv.org/abs/2612.10794 ; Dec 7, Dec 8 discovery; abstract only.
+- **SIS:** DESCRIPTIVE_ONLY measurement; SDR PROPAGATION_EFFECT hypothesis; BGT; TD/MEAS/ID/EG/BT; TRAJECTORY_METRIC_DIAGNOSTIC_VALIDITY; CL1/I1/T1. First coder provisional; no adjudicated promotion.
+- **Evidence / boundary / kill test:** INSTRUMENT/LIMIT: GAIA and WebVoyager, tool-use entropy, plan divergence, reasoning-action correlation; human agreement reported. Metrics may reflect task difficulty and trajectory length; no causal gold or actual repair established. Inject known causal and noncausal disturbances, compare localization and realized repair. SHARPENS; Worth Skimming.
+
+### SIS-CAND-20261209-09｜Action Decision Models for Computer Use
+- **StudyVersionRecord:** Ma et al.; https://arxiv.org/abs/2612.11711 ; Dec 7, Dec 8 listing; abstract only.
+- **SIS:** ASR ACTION_SELECTION_EFFECT candidate; separate SCF CAUSAL_MECHANISM_EFFECT candidate for actor training; BGT; DR/MI/TD/MEAS/ID/BT; LOOKAHEAD_DISTILLED_ACTION_PREFERENCE_UTILITY; CL1/I1/T1. First coder provisional; no adjudicated promotion.
+- **Evidence / boundary / kill test:** SUPPORT/LIMIT: teacher compares short action continuations with privileged lookahead, student uses current history; reported compact 4M head matches 4B decoder with ~40% fewer system FLOPs; Qwen3.5-9B SFT+ADM 60.1% OSWorld-Verified; offline preference and online RL gains reported. Teacher knowledge, browser modes, candidate pool and offline cost differ; task outcome and short-horizon preference not identical. Match candidate sets, budget and teacher label access, test delayed harms. SHARPENS; Worth Skimming.
+
+## Synthesis and Impact
+1. Error detection and repairability are distinct: measure P(error), P(repair|error), P(damage|correct), actual downstream cost and net gain. Factorial base/replacement model, task boundary, budget; no-op and sham intervention.
+2. Correct answers can be nonresponsive to decisive evidence. Paired decisive and decoy edits, history/no-history and appropriate abstention; validate actual decision utility not confidence alone.
+3. Persistent assets are context-conditional: frozen source asset vs no asset vs targeted repair vs fresh acquisition, pre/post drift, repeated tasks and matched lifetime cost.
+4. Communication is a possible learnable component capability; organization effects depend on task structure. Distinguish receiver message dependence, independent capability measurement, and fixed-policy transfer from mechanism invariance.
+5. NOVA deployment and PULSE human feedback strengthen outcome validity but do not establish meta-improvement or objective task correctness. Use common-target optimizer swaps and independent outcomes; account for selection denominators, human ratings and missingness.
+Impact: MEASUREMENT_IDENTIFICATION_DELTA; secondary BENCHMARK_DELTA; CorePressure WATCH; ScientificCoreDelta 0. §§36–38,82,91–94,165,FR5 checked; no uncovered estimand or nonreplaceable capability. No normative change. P0 067/100/121: audits/SIS_P0_Reaudit_2026-12-09.md (relative to evidence-map); no final promotion.
+
