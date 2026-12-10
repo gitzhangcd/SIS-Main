@@ -3743,3 +3743,62 @@ Base 2d2e0d073c0f19651780fb35d8f2f9729db228b7; arXiv cs.AI Dec 9 https://arxiv.o
 4. Closed-loop discovery contamination increases when new-valid mass falls; test anchored exploration and adaptive verifier thresholds with exact true/false discovery labels; no theorem-to-empirical-law promotion.
 5. Executable research benchmarks and causal-world benchmarks are distinct from meta-improvement; common-target editor swaps; construct-to-instrument registry with provenance and disagreements.
 Impact: MEASUREMENT_IDENTIFICATION_DELTA; secondary BENCHMARK_DELTA; CorePressure WATCH; ScientificCoreDelta 0. §§36,38,54,65–69,74–82,91–94,165,170,FR5: existing estimands and framework capabilities express these questions. No core amendment. Audit: literature/evidence-map/audits/SIS_P0_Reaudit_2026-12-10.md. No independent reproduction or second-coder adjudication.
+
+
+---
+
+# SIS Daily Literature Update｜2026-12-11
+Base 8d04f07b7ac5dee43c66ba48dc50f490d9f4048b. SIS spec and frozen map/queue/schema read. arXiv cs.AI Dec 10 announcement https://arxiv.org/list/cs.AI/new 406 total, 100 primary new; https://arxiv.org/list/cs.AI/recent 255 new/cross-list. Targeted screening not exhaustive. Eight Dec 9 preprints, one delayed EMNLP formal paper. OpenReview/NeurIPS, ACL/EMNLP, PMLR/ICML, ICLR, journal and technical searches targeted; Nature Dec 9 Perspective https://www.nature.com/articles/s41586-026-11374-x context only; Agentic Evals Dec 10 https://insight.agenticstandardmodel.ai/evals/ discovery only. No independent replication. Exact title and identifiers checked against registry; EMNLP preprint lineage not established. No core changes.
+
+### SIS-CAND-20261211-01｜On the science of autonomous research and discovery I
+- **StudyVersionRecord:** Jiang et al.; Dec 9 preprint; https://arxiv.org/html/2612.15488v1 §§1.2, 3–4; canonical 2612.15488.
+- **SIS:** SDR LONG_HORIZON_EFFECT; separate ASR POLICY_VALUE and SCF ORGANIZATION_EFFECT hypotheses; BGT; TD/DR/MI/IA/MEAS/ID/BT; SEARCH_DYNAMICS_BY_LANDSCAPE_AND_COMPUTE; CL0/I0/T0 theory, CL1/I1/T1 empirical; SUPPORT/NULL/LIMIT. First-coder provisional, not adjudicated.
+- **Evidence / boundaries / kill test:** NK landscape theory and eight code/optimization tasks. Optimally tuned single sampler at least as compute efficient as parallel cohorts in model; parallelism saves wall time, not necessarily compute. Iteration advantage varies with budget and landscape: pruning ~160x IID calls to comparable reward vs protein surrogate often no advantage. Uniform small moves and landscape assumptions do not fit biased LLM proposals exactly; protein score not wet-lab validity. Test fixed total compute AND latency, independent seeds, proposal-scale/landscape factorial and prompt diversity. SHARPENS; Must Read.
+
+### SIS-CAND-20261211-02｜Proof or Hack? Hacks are Contagious, Intelligence is Less So
+- **StudyVersionRecord:** Lin & Belkin; Dec 9 preprint; https://arxiv.org/html/2612.15466v1 abstract/§§2–3; canonical 2612.15466.
+- **SIS:** SDR PROPAGATION_EFFECT candidate; measurement D2 diagnostic DESCRIPTIVE_ONLY; BGT; TD/EG/MEAS/ID/BT; VERIFIER_FAILURE_TRANSFER_VS_VALID_KNOWLEDGE; CL1/I1/T1; LIMIT/INSTRUMENT. First-coder provisional, not adjudicated.
+- **Evidence / boundaries / kill test:** Demonstration-diversification test: compare cross-problem transfer of known invalid artifacts vs correct proofs and propagation through groups. Shared verifier can make invalid outputs appear generalizable; transfer signal is a diagnostic not a soundness proof. Selected math problems, models and verifier family, access to demonstration and independent verifier assumptions. Evaluate blinded valid/invalid artifacts across independently implemented verifiers; measure false alarms and missed failures. Do not infer validity or invalidity of any unresolved proof solely from this test. SHARPENS; Must Read.
+
+### SIS-CAND-20261211-03｜Training LLMs to Guide Research by Studying AI Research Papers
+- **StudyVersionRecord:** Qu et al.; Dec 9 preprint; https://arxiv.org/abs/2612.15445 and https://arxiv.org/html/2612.15445v1 abstract/§§3–4 overview; canonical 2612.15445.
+- **SIS:** SCF CAUSAL_MECHANISM_EFFECT candidate; BGT; MI/EG/MEAS/ID/BT; PAPER_DERIVED_DECISION_TRAINING_RESEARCH_GUIDANCE; CL1/I1/T1; SUPPORT/LIMIT. First-coder provisional, not adjudicated.
+- **Evidence / boundaries / kill test:** PESTO extracts linked research decisions and rubric tasks from papers; SFT+RL 27B model, held-out tasks and executable downstream study including extension of excluded ICML oral paper. Rubric fidelity, training exposure, implementation agent and selection cost may confound; no independent novelty or optimizer recursion claim. Compare matched paper QA vs decision tasks vs random rubric; independent implementation and unseen post-cutoff targets. SHARPENS; Must Read.
+
+### SIS-CAND-20261211-04｜CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents
+- **StudyVersionRecord:** Chen et al.; Dec 9 preprint, author-reported AAAI 2027 acceptance not independently archived; https://arxiv.org/html/2612.15367v1 abstract/construct/evaluation; canonical 2612.15367.
+- **SIS:** DESCRIPTIVE_ONLY instrument; SCF CAUSAL_MECHANISM_EFFECT and SDR TRAJECTORY_EFFECT hypotheses; BGT; TD/MI/MEAS/ID/EG/BT; PAIRED_STATE_ACTION_SUCCESS_UNDER_LATE_BOUND_PROBE; CL1/I1/T1; INSTRUMENT/LIMIT. First-coder provisional, not adjudicated.
+- **Evidence / boundaries / kill test:** 14 routes, 3 access envelopes, 8 relation families, 32–128K tokens. Native pre-probe routes PCS 0–26.3%, post-probe raw retrieval 81.3–98.8%; fresh semantic-hard direct lexical/dense 13.8–21.3%, generated query 86.3%. State recovery not action correctness. Storage, visibility, timing and upstream resources differ across envelopes; constructed pairs not general deployment. Compare within same access envelope and budget, independent held-out state/action oracle. SHARPENS; Must Read.
+
+### SIS-CAND-20261211-05｜EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator
+- **StudyVersionRecord:** Jiang et al.; Dec 9 preprint; https://arxiv.org/abs/2612.15347 and https://arxiv.org/html/2612.15347v1 abstract/§3 overview; canonical 2612.15347.
+- **SIS:** SCF MECHANISM_INTERACTION_EFFECT candidate; ASR POLICY_VALUE hypothesis; BGT; CSCI hypothesis; MI/DR/TD/MEAS/ID/EG/BT; ADAPTIVE_HINT_AND_EXECUTOR_JOINT_TRAINING; CL1/I1/T1; SUPPORT/LIMIT. First-coder provisional, not adjudicated.
+- **Evidence / boundaries / kill test:** Alternating agent and hint-generator updates, persistent useful-hint history and fresh same-task outcomes. Up to +5.6pp agentic and +3.1pp average math vs RLSD, 2 agentic and 6 math benchmarks. Extra rollouts, hint access and training budgets can confound; joint improvement not independent meta-improvement. Freeze generator/executor in crossed checkpoints, common-target hint tests and matched total budget. SHARPENS; Must Read.
+
+### SIS-CAND-20261211-06｜Multiplicity Amnesia and Paralysis in LLM Data Agents
+- **StudyVersionRecord:** Eldridge et al.; Dec 9 preprint; https://arxiv.org/html/2612.15333v1 §§3.3,3.5–3.6 Tables 1,3; canonical 2612.15333.
+- **SIS:** SCF ORGANIZATION_EFFECT candidate; independent ASR SELECTIVE_ACTION_UTILITY hypothesis; BGT; MI/DR/EG/MEAS/ID/BT; EXTERNAL_MULTIPLICITY_LEDGER_AND_CERTIFICATION; CL1/I2-local candidate/T1; SUPPORT/LIMIT/INSTRUMENT. First-coder provisional, not adjudicated.
+- **Evidence / boundaries / kill test:** Study1 120 sessions, null failures 18/28 unassisted vs 0/28 both prompted statistician and SignalGuard; signal recall 50.0%,13.9%,55.6%; pooled holdout FDR 52.4%,0%,3.9%. Preregistered noninferiority, not superiority; study2 207/208 analyzable, stats-matched arm still differs in prompt. Known DGP and holdout not same truth, clusters within four models; independent preregistration hashes not verified. Match prompt/statistics, ledger toggle, independent seeds and adaptive hypothesis stream; measure both false findings and recall. SHARPENS; Must Read.
+
+### SIS-CAND-20261211-07｜Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement
+- **StudyVersionRecord:** Liu et al.; Dec 9 preprint; https://arxiv.org/abs/2612.15230 abstract; canonical 2612.15230.
+- **SIS:** ASR POLICY_VALUE candidate; separate SCF ORGANIZATION_EFFECT hypothesis; BGT; DR/TD/MI/EG/MEAS/ID/BT; LOCKED_EVALUATION_LAYER_SINGLE_LAYER_EDIT_UTILITY; CL1/I1/T2 performance-only candidate; SUPPORT/LIMIT. First-coder provisional, not adjudicated.
+- **Evidence / boundaries / kill test:** SearchEvo locks sandbox/gateway/judge and edits four execution layers with three-state gate. Up to +10.1 DRACO points, 57% lower end-to-end cost, frozen DRACO-practice asset transferred to ResearchRubrics up to +15.9 points. Abstract only, search budgets and live web drift unknown; ordered layers not identified causal chain; no meta-improvement. Freeze snapshots, compare matched stateful editor and layer-specific randomized edits, target independent verifier. SHARPENS; Must Read.
+
+### SIS-CAND-20261211-08｜When Gates Block Context: Faint Visual Inputs in Multimodal Models
+- **StudyVersionRecord:** Sun et al.; Dec 9 preprint; https://arxiv.org/abs/2612.15170 abstract; canonical 2612.15170.
+- **SIS:** SCF MEDIATED_MECHANISM_EFFECT hypothesis; BGT; MI/IA/MEAS/ID/BT; FORWARD_GATE_RESTORATION_GRADIENT_AMPLIFICATION; CL1/I2-local candidate/T1; SUPPORT/LIMIT. First-coder provisional, not adjudicated.
+- **Evidence / boundaries / kill test:** 13 checkpoints, shrinking visual feature produces very large gradient amplification; restoring forward gate removes up to 20 orders vs derivative cut up to 5. Specific internal gradient response not downstream clinical or system capability; extreme input norms and gate family, numerical precision. Compare gate interventions across matched models, measure actual task and training outcomes, check mediation. SHARPENS; Worth Skimming.
+
+### SIS-CAND-20261211-09｜Rethinking the Evaluation of Efficiency Methods for Multi-Agent Systems
+- **StudyVersionRecord:** Zhang et al.; EMNLP Oct 2026 peer-reviewed, delayed discovery; https://aclanthology.org/2026.emnlp-main.798/ DOI 10.18653/2026.emnlp-main.798; official abstract and award notice; earlier lineage not found; canonical 2026.emnlp-main.798.
+- **SIS:** SCF ORGANIZATION_EFFECT candidate; BGT; MI/IA/MEAS/ID/BT; ARCHITECTURE_MATCHED_PRUNING_EFFICIENCY; CL1/I1/T1; NULL/LIMIT/INSTRUMENT. First-coder provisional, not adjudicated.
+- **Evidence / boundaries / kill test:** Shared model, registry and runtime with controlled topology/scale/depth/tool access; many apparent efficiency gains attributable to setup, structural collapse or strong random pruning baseline. Abstract-only; task selection and full cost accounting pending. Compare fixed total budget, random pruning and single component in genuinely coordination-demanding tasks. SHARPENS/CHALLENGES engineering assumption; Must Read.
+
+## Synthesis and Impact
+1. Separate compute efficiency from elapsed-time gain and measure search budget response curves; landscape roughness, proposal distance and prior bias are boundary variables.
+2. Measure propagation of valid knowledge and invalid verifier-dependent artifacts independently; transfer is not causal validity.
+3. Precommit state access, late-bound query and paired state/action gold; avoid pooling unequal access envelopes.
+4. External statistical ledger can jointly address multiplicity and missed discoveries; distinguish null failure, exact DGP FDR, holdout replication, recall and coverage; same task and information controls.
+5. Joint editor/executor training or paper-derived research guidance does not establish recursive meta-improvement; common-target frozen editor swaps and independent executable evaluation.
+Impact MEASUREMENT_IDENTIFICATION_DELTA; secondary BENCHMARK_DELTA; CorePressure WATCH; ScientificCoreDelta 0. Existing §§19–38,53–56,65–82,91–94,95–104,FR5 cover scientific questions. P0 deep audit literature/evidence-map/audits/SIS_P0_Reaudit_2026-12-11.md; two studies six claim dispositions, no formal promotions. No second coder or independent reproduction. 
