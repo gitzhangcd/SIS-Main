@@ -1,0 +1,11 @@
+# SIS P0 Deep Claim Re-Audit — 2026-12-13
+
+Base 4d2c3c3e3e212e6fc76e93f111976ef77cd50c46; first coder only; previous audit 2026-10-30 preserved. Source https://arxiv.org/html/2604.14585v1 (16 Apr 2026), §§3–4,6, Tables 1–3. Historical candidate not inherited.
+
+| Claim | Anchors and observation | Routing / estimand / profile | Ceiling / decision / boundaries |
+|---|---|---|---|
+| 045-C1 | §4 Table 2; 72 Haiku runs (6 methods × 4 tasks × 3 repeats), 49% below zero-shot; HelpSteer2 best +6.8 points; Nova 14/24 method-task means below baseline | ASR POLICY_VALUE candidate; BGT; DR/MEAS/BT/ID | CL1/I1/T1 confirmed local mixed/null evidence. Equal candidate count ~100 not complete cost; 20 training questions, 100 held-out, shared judge and repeated tasks; binomial p=.91 is not equivalence or independent Bernoulli trial proof. |
+| 045-C2 | §3 Table 1, 10×10 prompts × 30 questions × 6 model-task cells; interaction 0.18–2.15% variance, all F<1 and p>.52; joint-independent gap 0–3.3 points | SCF MECHANISM_INTERACTION_EFFECT candidate; BGT; IA/MI/MEAS/ID/BT; CSCI hypothesis only | CL1/I2-local candidate/T1 confirmed local null; fixed prompt grid, judge, question blocking and finite power. No independent capability construct or equivalence margin; no general independence. |
+| 045-C3 | §6 Table 3, proposed $85 coupling/headroom screening; threshold 2 points; cost examples estimates, not prospective policy trial | ASR SELECTIVE_ACTION_UTILITY hypothesis; BGT; DR/ID/MEAS/BT | Split prior exploratory CL1: C3a descriptive proposed procedure and cost estimate CL0/I0/T0; C3b actual policy value CL0 hypothesis/I0/T0, no promotion. Do not treat F<1 or best-of-20 screening as validated stopping rule. |
+
+Kill test: preregister smallest relevant interaction and gain, use independent task families and random seeds, randomized diagnostic-gated vs always-optimize vs no-change policy, measure net utility with matched resource capacity and complete realized cost, hold out final validation. Estimate uncertainty with task/seed clustering. Separate measured performance, mechanism interaction, policy selection. No change to final adjudication or paper-level historical labels. 086 (Flag Game) and 023 (Memory Portability) HTML unavailable; no material new result and no queue change. No final CL2+ promotion, no T3/T4.
