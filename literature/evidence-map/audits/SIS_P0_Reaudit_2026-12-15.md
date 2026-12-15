@@ -1,0 +1,15 @@
+# SIS P0 Deep Claim-Level Re-Audit — 2026-12-15
+
+Base 1930005f2765cf5d42d6111bf9b83a92a765d0db. SIS v0.3.1 and P0 ClaimRecord schema unchanged. First-coder deep audit only; independent second coder and adjudication pending. Retain registry triage labels and final queue fields, not evidence promotion.
+
+## SIS-LIT-048 — Verified Critical Step Optimization for LLM Agents
+Version: Li et al., Findings ACL 2026, https://aclanthology.org/2026.findings-acl.1974/ ; same lineage as arXiv:2602.03412 per prior audit 2026-10-31. Official PDF https://aclanthology.org/2026.findings-acl.1974.pdf §§3.2–3.3, 4.1–4.3, 5.1, pp39630–39633; visually checked PDF pages 39631–39633. Existing 048-C1–C3 re-audited.
+
+| Claim | Anchor and result | Scientific route / profile / estimand | Audit decision and ceiling |
+|---|---|---|---|
+| 048-C1 | §3.2, p39631: expert replacement and subsequent target-policy execution; only successful branches retained | SDR RECOVERY_EFFECT candidate; BGT; TD/MI/ID/MEAS/BT; SELECTED_BRANCH_OUTCOME_FLIP | Confirm actual witnessed recovery and reachability; CL1/I2-local candidate/T0; historical local CL2 candidate not certified. Selection on success plus no matched repeated original-action continuation prevents population average recovery or necessity inference. |
+| 048-C2a | §5.1 Table 3 p39633: PRM+verification 49.5%, 671 preference pairs; verification alone 48.5%, 1967 pairs | ASR POLICY_VALUE candidate for locus screening; BGT; DR/TD/MEAS/ID/BT; PRM_SCREENING_UNDER_VERIFICATION | Split; CL1/I1/T1 SUPPORT/LIMIT; pair count is not end-to-end compute. Training composition and sample count change; no equivalence established. |
+| 048-C2b | Table 3: PRM without verification 43.6%, 4126 pairs vs 49.5%, 671 with verification | SCF CAUSAL_MECHANISM_EFFECT candidate; BGT; MI/EG/MEAS/ID/BT; VERIFICATION_FILTER_TRAINING_PACKAGE_EFFECT | Split; CL1/I1/T1 SUPPORT/LIMIT; verification changes dataset quality and size, not isolated mediator. |
+| 048-C3 | Table 1: SFT 35.9→49.5 on GAIA-Text-103; 23→29 on XBench; 3 runs; Table 2 expert success+policy failure 49.5 vs expert-only 46.6, policy-only 42.7 | SCF CAUSAL_MECHANISM_EFFECT candidate; BGT; MI/MEAS/ID/BT; SELECTIVE_VERIFIED_STEP_POSTTRAIN_PERFORMANCE | Confirm CL1/I1/T1 for composite training; evaluator uses LLM with gold reference, expert model also PRM; real web variation, no full cost parity. No CL3 mediator or independent transport. |
+
+Boundary variables: policy capability, candidate count, PRM thresholds, expert quality, initial failed-state selection, stochastic suffix, web environment, gold judge, dataset size, full training/verification costs. Decision-time evidence: retrospective successful branches constitute training evidence, not online regulator performance. Kill test: preselect eligible states, randomize original action / expert edit / sham, repeated paired same-state suffix runs with environment reset and independent Gold; then equal-cost training with PRM x verification factorial and sealed tasks. Record all candidate branches including failed ones. No formal CL2+ promotion, no final field updates. Preserve prior audit history. 
