@@ -1,0 +1,14 @@
+# SIS P0 Deep Claim-Level Re-Audit — 2026-12-20
+
+Base 010e9b636c56ec5eedf820f13e376cdd039172ec; first coder only. Prior 2026-11-28 059 record preserved. No final adjudication.
+## SIS-LIT-059 Asclepius
+Yuan et al., EMNLP Findings October 2026, pp.44611–44629; https://aclanthology.org/2026.findings-emnlp.2094.pdf ; preprint https://arxiv.org/abs/2609.13543 same study. Reviewed §§5–6, Appendix E Tables 5,7–10; inspected PDF pages 44627–44628. Previous audit already recognized held-out result and marginal manual null; new focus is counter-specific non-monotonicity and baseline-defined severity stratum.
+
+| Claim | Anchor and observation | Routing and capability | Decision |
+|---|---|---|---|
+| 059-C1 | Table 2 held-out 4 batches (48 patients), critical action +.625 p=.024; overall +.193 ns, timeliness +.312 ns; Dx 4.44→4.33 Table 5 | SCF ORGANIZATION_EFFECT candidate; BGT; MI/TD/MEAS/ID/BT | CL1/I1/T1 SUPPORT/LIMIT confirm; not patient outcome or proof of equivalence |
+| 059-C2 | Table 9 fixed skills+subagents original vs evolved manual: overall +.12 p=.364 all batches, +.02 p=.883 held-out | SCF CAUSAL_MECHANISM_EFFECT for frozen manual contrast; ASR POLICY_VALUE is separate hypothesis; BGT; MI/DR/MEAS/ID/EG/BT | CL1/I2-local candidate/T1 NULL/LIMIT; no equivalence; no proof of optimizer value from static manual comparison |
+| 059-C3a | Table 10: baseline drift 16→57%, full 10→12%; incomplete 19% baseline, 7% H, 9% full, 20% SA; neglect gap 1.13→.23; severe group defined by baseline holistic encounter rating ≤2, n=20 | DESCRIPTIVE_ONLY/BGT; TD/MEAS/ID/BT; TRACE_COUNTER_CONSTRUCT_VALIDITY | CL1/I1/T0 INSTRUMENT/LIMIT; full not best for each counter; subgroup outcome-conditioned rather than pre-treatment acuity |
+| 059-C3b | §6.2–6.3, Tables 7–10: incomplete factorial, differing manual versions; pooled search+holdout, one rollout per batch/configuration | SDR PROPAGATION_EFFECT hypothesis, separate SCF MECHANISM_INTERACTION_EFFECT hypothesis; BGT; TD/MI/IA/MEAS/ID/BT | CL0/I0/T0; counter covariance and joint gains not identified causal coupling or recovery |
+
+Prior C3 split into measurement and mechanism hypothesis; C2 route sharpened (SCF for actual frozen-manual contrast, ASR hypothesis only). Preserve historical CL2 candidate and all final fields. No claim of independent patient safety, no generalization beyond simulator. Patient/batch dependence, common rubric and LLM grading, possible simulation/judge family correlation, one run per batch; held-out significance on one dimension. Kill: pre-treatment clinically defined acuity strata, matched resource 2^3 factorial and randomized same-state correction, repeated independent shifts, blinded clinician and executable event gold; compare frozen manual vs independently evolved manual across multiple seeds. No final promotion or causal transport.
