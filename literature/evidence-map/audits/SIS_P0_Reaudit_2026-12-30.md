@@ -1,0 +1,11 @@
+# SIS P0 Deep Claim-Level Re-Audit — 2026-12-30
+
+Authority parent 5c12cffbe5a24621e47c93f3ec148f5c72bfedaa; prior audit literature/evidence-map/audits/SIS_P0_Reaudit_2026-11-15.md. SIS-LIT-008 MAPRO, Findings EACL 2026, https://aclanthology.org/2026.findings-eacl.233.pdf pp.4462–4466, Tables 3–4, §4.5. PDF p.4465 visually inspected. First coder only; preserve historical labels and final fields.
+
+- 008-C1 confirm bundled joint prompt set optimization SCF ORGANIZATION_EFFECT candidate, BGT MI/IA/MEAS/ID/BT CL1/I1/T1 SUPPORT/LIMIT. Table 3 Llama swarm HumanEval-ET 75.00 MAPRO vs 71.25 unoptimized, CodeContest 37.17 vs 34.91, but GSM8K 92.38 vs 93.14 unoptimized and 92.58 direct. Not universally superior; no isolated causal interaction (no factorial prompt swaps); independent role ability absent, CSCI CL0.
+- 008-C2a split MAP selection utility ASR ACTION_SELECTION_EFFECT candidate DR/MI/MEAS/ID/BT CL1/I1/T0. Mathematical MAP optimum pertains to finite candidate pool and factorized surrogate tree under stated assumptions; does not ensure global actual task utility. §4.5 calls measure not full FLOPs/token/dollars/latency; TPE S=20 slightly faster. No independent causal ranking of equal-information compute-matched search. CL0 for global actual optimality.
+- 008-C2b new split demonstration-guided scoring SCF CAUSAL_MECHANISM_EFFECT candidate MI/MEAS/ID/BT CL1/I1/T1. Table 4 with vs without demonstrations HumanEval-ET 80.21 vs 76.04 (+4.17 pp), CodeContest 31.52 vs 29.70 (+1.82), GSM8K 93.48 vs 92.86 (+0.62). Mean ± SD, not paired CI; additional information and cost. Seven relative drops 0.66–5.78%; no mediator proof.
+- 008-C3 split heuristic downstream blame (DESCRIPTIVE_ONLY/CL1/I1/T0 where measured) vs true SDR PROPAGATION_EFFECT/RECOVERY_EFFECT hypothesis CL0/I0/T0, BGT TD/IA/ID/EG/MEAS/BT. §3.3 critic and upstream blame generated from observed input/outcome; no actual common-state counterfactual fault attribution established.
+- No promotion, no T3/T4. Keep source and first audit. Kill test: cross prompt swaps on fixed topology, same candidate pool and full resources; compare random/heuristic/actual oracle blame and actual re-execution; independent role measurement and holdout tasks, multiple independent optimizer seeds. This is a claim split/confirmation, not a second coder adjudication.
+
+WHALE primary HTML inaccessible; unchanged.
